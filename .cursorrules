@@ -1,0 +1,25 @@
+# Emoji Verse Project Rules
+
+## 技术栈
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- OpenAI API
+
+## 代码风格
+- 使用 TypeScript 严格模式
+- 组件使用函数式组件
+- 优先使用 Tailwind CSS 类名
+- 保持组件简洁，单一职责
+
+## 命名规范
+- 组件文件使用 PascalCase
+- 普通文件使用 kebab-case
+- 变量使用 camelCase
+
+## 最佳实践
+- 使用 'use client' 标记客户端组件
+- API 路由放在 app/api 目录
+- 共享组件放在 components 目录
+- 环境变量使用 .env.local
+
